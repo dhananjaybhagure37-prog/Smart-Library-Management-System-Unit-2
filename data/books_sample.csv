@@ -1,0 +1,13 @@
+book_id,title,author,publisher,category,isbn,year,edition,available,price,shelf_number
+B1001,The Great Gatsby,F. Scott Fitzgerald,Scribner,Fiction,978-0743273565,1925,Reprint Edition,True,12.99,A-14
+B1002,Dune,Frank Herbert,Chilton Books,Sci-Fi,978-0441172719,1965,1st Edition,True,14.50,S-03
+B1003,1984,George Orwell,Secker & Warburg,Fiction,978-0451524935,1949,Signet Classic,False,9.99,A-18
+B1004,Animal Farm,George Orwell,Secker & Warburg,Fiction,978-0451526342,1945,75th Anniversary,True,8.99,A-19
+B1005,Effective Python,Brett Slatkin,Addison-Wesley,Programming,978-0134853987,2019,2nd Edition,True,44.99,P-01
+B1006,Clean Code,Robert C. Martin,Prentice Hall,Programming,978-0132350884,2008,1st Edition,False,42.00,P-04
+B1007,Python Crash Course,Eric Matthes,No Starch Press,Programming,978-1718502703,2023,3rd Edition,True,39.95,P-02
+B1008,Foundation,Isaac Asimov,Gnome Press,Sci-Fi,978-0553293357,1951,Bantam Edition,True,11.50,S-07
+B1009,Sapiens,Yuval Noah Harari,Harper,History,978-0062316097,2015,1st US Edition,True,18.99,H-05
+B1010,Atomic Habits,James Clear,Avery,Self-Help,978-0735211292,2018,1st Edition,False,16.99,SH-02
+B1011,Dune Messiah,Frank Herbert,Putnam,Sci-Fi,978-0593098233,1969,Ace Edition,True,13.75,S-04
+B1012,Guns Germs And Steel,Jared Diamond,W. W. Norton,History,978-0393354324,1997,20th Anniversary,True,17.50,H-09

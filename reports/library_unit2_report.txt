@@ -1,0 +1,72 @@
+=========================================================================
+           SMART LIBRARY MANAGEMENT SYSTEM - UNIT 2 FULL REPORT          
+=========================================================================
+Total Books: 13 | Available: 10 | Borrowed: 3
+Unique Categories (5): Fiction, History, Programming, Sci-Fi, Self-Help
+Unique Authors (11): Brett Slatkin, Eric Matthes, F. Scott Fitzgerald, Frank Herbert, George Orwell, Isaac Asimov, James Clear, Jared Diamond, Luciano Ramalho, Robert C. Martin, Yuval Noah Harari
+Registered Members (Set): 5
+Policy Config (Tuple): Fine/Day=$5.00, Loan=14 days, Max Books=3
+
+--- Catalogue Table (List of Book Dictionaries) ---
+ID       Title                        Author                 Category           Price  Status    
+--------------------------------------------------------------------------------------------------
+B1001    The Great Gatsby             F. Scott Fitzgerald    Fiction            12.99  Available 
+B1002    Dune                         Frank Herbert          Sci-Fi             14.50  Available 
+B1003    1984                         George Orwell          Fiction             9.99  Borrowed  
+B1004    Animal Farm                  George Orwell          Fiction             8.99  Available 
+B1005    Effective Python             Brett Slatkin          Programming        44.99  Available 
+B1006    Clean Code                   Robert C. Martin       Programming        42.00  Borrowed  
+B1007    Python Crash Course          Eric Matthes           Programming        39.95  Available 
+B1008    Foundation                   Isaac Asimov           Sci-Fi             11.50  Available 
+B1009    Sapiens                      Yuval Noah Harari      History            18.99  Available 
+B1010    Atomic Habits                James Clear            Self-Help          16.99  Borrowed  
+B1011    Dune Messiah                 Frank Herbert          Sci-Fi             13.75  Available 
+B1012    Guns Germs And Steel         Jared Diamond          History            17.50  Available 
+B1099    Fluent Python                Luciano Ramalho        Programming        49.50  Available 
+
+--- Alphabetically Sorted Titles (List.sort) ---
+  1. 1984
+  2. Animal Farm
+  3. Atomic Habits
+  4. Clean Code
+  5. Dune
+  6. Dune Messiah
+  7. Effective Python
+  8. Fluent Python
+  9. Foundation
+  10. Guns Germs And Steel
+  11. Python Crash Course
+  12. Sapiens
+  13. The Great Gatsby
+
+--- Nested [Title, Author] Summary Pairs (List of Lists) ---
+  ['The Great Gatsby', 'F. Scott Fitzgerald']
+  ['Dune', 'Frank Herbert']
+  ['1984', 'George Orwell']
+  ['Animal Farm', 'George Orwell']
+  ['Effective Python', 'Brett Slatkin']
+  ['Clean Code', 'Robert C. Martin']
+  ['Python Crash Course', 'Eric Matthes']
+  ['Foundation', 'Isaac Asimov']
+  ['Sapiens', 'Yuval Noah Harari']
+  ['Atomic Habits', 'James Clear']
+  ['Dune Messiah', 'Frank Herbert']
+  ['Guns Germs And Steel', 'Jared Diamond']
+  ['Fluent Python', 'Luciano Ramalho']
+
+--- Tab-Separated String Report (join & f-strings) ---
+Book ID	|	Title	|	Author	|	Status
+------------------------------------------------------------------------
+B1001	|	The Great Gatsby	|	F. Scott Fitzgerald	|	Available
+B1002	|	Dune	|	Frank Herbert	|	Available
+B1003	|	1984	|	George Orwell	|	Borrowed
+B1004	|	Animal Farm	|	George Orwell	|	Available
+B1005	|	Effective Python	|	Brett Slatkin	|	Available
+B1006	|	Clean Code	|	Robert C. Martin	|	Borrowed
+B1007	|	Python Crash Course	|	Eric Matthes	|	Available
+B1008	|	Foundation	|	Isaac Asimov	|	Available
+B1009	|	Sapiens	|	Yuval Noah Harari	|	Available
+B1010	|	Atomic Habits	|	James Clear	|	Borrowed
+B1011	|	Dune Messiah	|	Frank Herbert	|	Available
+B1012	|	Guns Germs And Steel	|	Jared Diamond	|	Available
+B1099	|	Fluent Python	|	Luciano Ramalho	|	Available

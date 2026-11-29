@@ -1,0 +1,4 @@
+# Core application and automated tests use Python 3.10+ Standard Library only.
+# Optional packages below are only needed to regenerate flowchart PNGs or Word submission docs:
+matplotlib>=3.7.0
+Pillow>=10.0.0
